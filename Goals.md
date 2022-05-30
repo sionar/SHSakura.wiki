@@ -10,6 +10,7 @@ Include base functionality from Secret Hitler CE
 7. Other options same as in CE
 8. Same expansion options as in CE
 9. UI for roles
+10. Auto vote UI buttons.
 
 
 **During game**
