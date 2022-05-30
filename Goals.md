@@ -35,6 +35,10 @@ Include base functionality from Secret Hitler CE
 15. log of policy draws
 
 
+**Expansion features**
+1. When playing abilities, the game will tell them if they cannot play it. (Button on the ability) ! 
 
-Add features for expansion
+
+**Tool features**
+1. Detective - deal out the correct # of inspected cards
 
